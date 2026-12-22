@@ -1,0 +1,41 @@
+skenario,query_id,kategori,RR,P@1,R@1,Hit@1,P@3,R@3,Hit@3,P@5,R@5,Hit@5,P@10,R@10,Hit@10
+A,PKH_001,Kriteria Kelayakan,1.0,1.0,0.5,1,0.333333,0.5,1,0.2,0.5,1,0.1,0.5,1
+A,PKH_002,Kriteria Kelayakan,0.125,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.1,1.0,1
+A,PKH_003,Nominal & Jadwal,1.0,1.0,0.333333,1,0.666667,0.666667,1,0.4,0.666667,1,0.2,0.666667,1
+A,PKH_004,Nominal & Jadwal,0.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0
+A,PKH_005,Prosedur Administratif,1.0,1.0,0.166667,1,0.666667,0.333333,1,0.4,0.333333,1,0.3,0.5,1
+A,PKH_006,Prosedur Administratif,1.0,1.0,0.5,1,0.333333,0.5,1,0.4,1.0,1,0.2,1.0,1
+A,PKH_007,Ketentuan Pengecualian/Perwalian,0.5,0.0,0.0,0,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+A,PKH_008,Ketentuan Pengecualian/Perwalian,1.0,1.0,1.0,1,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+A,PKH_009,Pengakhiran Bantuan,1.0,1.0,0.5,1,0.666667,1.0,1,0.4,1.0,1,0.2,1.0,1
+A,PKH_010,Pengakhiran Bantuan,0.5,0.0,0.0,0,0.333333,0.5,1,0.2,0.5,1,0.1,0.5,1
+A,ASPD_001,Kriteria Kelayakan,1.0,1.0,1.0,1,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+A,ASPD_002,Kriteria Kelayakan,0.25,0.0,0.0,0,0.0,0.0,0,0.2,1.0,1,0.1,1.0,1
+A,ASPD_003,Nominal & Jadwal,1.0,1.0,0.333333,1,0.333333,0.333333,1,0.4,0.666667,1,0.3,1.0,1
+A,ASPD_004,Nominal & Jadwal,0.125,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.1,1.0,1
+A,ASPD_005,Prosedur Administratif,1.0,1.0,0.2,1,0.666667,0.4,1,0.4,0.4,1,0.2,0.4,1
+A,ASPD_006,Prosedur Administratif,1.0,1.0,1.0,1,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+A,ASPD_007,Ketentuan Pengecualian/Perwalian,1.0,1.0,1.0,1,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+A,ASPD_008,Ketentuan Pengecualian/Perwalian,1.0,1.0,1.0,1,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+A,ASPD_009,Pengakhiran Bantuan,1.0,1.0,0.25,1,0.333333,0.25,1,0.2,0.25,1,0.4,1.0,1
+A,ASPD_010,Pengakhiran Bantuan,0.5,0.0,0.0,0,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+B,PKH_001,Kriteria Kelayakan,1.0,1.0,0.5,1,0.333333,0.5,1,0.2,0.5,1,0.1,0.5,1
+B,PKH_002,Kriteria Kelayakan,0.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0
+B,PKH_003,Nominal & Jadwal,0.166667,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.2,0.666667,1
+B,PKH_004,Nominal & Jadwal,0.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0
+B,PKH_005,Prosedur Administratif,0.2,0.0,0.0,0,0.0,0.0,0,0.2,0.166667,1,0.3,0.5,1
+B,PKH_006,Prosedur Administratif,0.5,0.0,0.0,0,0.333333,0.5,1,0.2,0.5,1,0.1,0.5,1
+B,PKH_007,Ketentuan Pengecualian/Perwalian,1.0,1.0,1.0,1,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+B,PKH_008,Ketentuan Pengecualian/Perwalian,0.0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0
+B,PKH_009,Pengakhiran Bantuan,1.0,1.0,0.5,1,0.333333,0.5,1,0.2,0.5,1,0.1,0.5,1
+B,PKH_010,Pengakhiran Bantuan,0.166667,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.1,0.5,1
+B,ASPD_001,Kriteria Kelayakan,0.111111,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.1,1.0,1
+B,ASPD_002,Kriteria Kelayakan,0.5,0.0,0.0,0,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+B,ASPD_003,Nominal & Jadwal,1.0,1.0,0.333333,1,0.666667,0.666667,1,0.6,1.0,1,0.3,1.0,1
+B,ASPD_004,Nominal & Jadwal,0.25,0.0,0.0,0,0.0,0.0,0,0.2,1.0,1,0.1,1.0,1
+B,ASPD_005,Prosedur Administratif,1.0,1.0,0.2,1,0.333333,0.2,1,0.2,0.2,1,0.1,0.2,1
+B,ASPD_006,Prosedur Administratif,0.5,0.0,0.0,0,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+B,ASPD_007,Ketentuan Pengecualian/Perwalian,1.0,1.0,1.0,1,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+B,ASPD_008,Ketentuan Pengecualian/Perwalian,0.5,0.0,0.0,0,0.333333,1.0,1,0.2,1.0,1,0.1,1.0,1
+B,ASPD_009,Pengakhiran Bantuan,0.5,0.0,0.0,0,0.333333,0.25,1,0.2,0.25,1,0.3,0.75,1
+B,ASPD_010,Pengakhiran Bantuan,0.111111,0.0,0.0,0,0.0,0.0,0,0.0,0.0,0,0.1,1.0,1

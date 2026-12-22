@@ -1,0 +1,33 @@
+{
+ "keterangan": "Pengukuran waktu komputasi pada laptop penelitian (sumber Tabel 6.8 naskah). Jalan lengkap 11 Des 2026 dengan pemanggilan API OpenAI untuk model A (vektor dihitung ulang, bukan vektor tersimpan), jadi MRR model A jalan ini 0,7475, sedikit berbeda dari hasil resmi 0,750. Skor resmi tetap hasil_eksperimen.json.",
+ "waktu_jalan": "2026-12-11T17:53:20+07:00",
+ "lingkungan": {
+  "python": "3.11.4",
+  "os": "Windows-10-10.0.26300-SP0",
+  "prosesor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+  "numpy": "2.4.6",
+  "torch": "2.14.1",
+  "transformers": "5.20.2",
+  "openai": "3.37.0",
+  "qdrant-client": "1.20.0",
+  "scipy": "1.17.1"
+ },
+ "waktu_detik": {
+  "embedding_korpus_B": 82.92996780000249,
+  "embedding_korpus_A": 5.765334299998358,
+  "upsert_embedding_A": 2.4530194999970263,
+  "upsert_embedding_B": 2.3772504000007757
+ },
+ "komputasi": {
+  "A": {
+   "bangun_indeks_detik": 8.218353799995384,
+   "rata2_per_query_ms": 369.1286149991356,
+   "ukuran_MB": 3.907584
+  },
+  "B": {
+   "bangun_indeks_detik": 85.30721820000326,
+   "rata2_per_query_ms": 85.42444500017154,
+   "ukuran_MB": 2.240512
+  }
+ }
+}

@@ -1,0 +1,1813 @@
+{
+ "PKH_001": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p11_c2_s2",
+    "ASPD_p02_c1_s1",
+    "PKH_p19_c1_s1",
+    "ASPD_p03_c1_s2",
+    "PKH_p03_c1_s1",
+    "PKH_p20_c1_s2",
+    "PKH_p26_c1_s4",
+    "PKH_p29_c1_s1",
+    "PKH_p08_c1_s4",
+    "ASPD_p14_c1_s1"
+   ],
+   "A": [
+    "PKH_p07_c1_s2",
+    "PKH_p26_c1_s4",
+    "PKH_p19_c1_s1",
+    "PKH_p16_c1_s2",
+    "PKH_p31_c1_s3",
+    "PKH_p11_c2_s2",
+    "PKH_p34_c2_s1",
+    "PKH_p08_c1_s2",
+    "PKH_p05_c1_s1",
+    "PKH_p23_c1_s2"
+   ],
+   "B": [
+    "PKH_p07_c1_s2",
+    "PKH_p32_c2_s1",
+    "PKH_p34_c1_s1",
+    "PKH_p26_c1_s4",
+    "PKH_p34_c1_s3",
+    "PKH_p12_c1_s2",
+    "PKH_p03_c1_s1",
+    "PKH_p24_c1_s3",
+    "PKH_p05_c1_s1",
+    "PKH_p11_c2_s3"
+   ],
+   "C": [
+    "PKH_p26_c1_s4",
+    "PKH_p03_c1_s1",
+    "PKH_p11_c2_s2",
+    "PKH_p07_c1_s2",
+    "ASPD_p02_c1_s1",
+    "PKH_p32_c2_s1",
+    "PKH_p19_c1_s1",
+    "PKH_p34_c1_s1",
+    "ASPD_p03_c1_s2",
+    "PKH_p34_c1_s3"
+   ],
+   "BM25_fakta": [
+    "PKH_p07_c1_s2",
+    "PKH_p03_c1_s1",
+    "PKH_p26_c1_s4",
+    "PKH_p07_c1_s3",
+    "PKH_p19_c1_s1"
+   ],
+   "A_fakta": [
+    "PKH_p07_c1_s2",
+    "PKH_p34_c2_s1",
+    "PKH_p26_c1_s4",
+    "PKH_p24_c1_s3",
+    "PKH_p05_c1_s2"
+   ]
+  },
+  "pool": [
+   "PKH_p03_c1_s1",
+   "PKH_p05_c1_s1",
+   "PKH_p05_c1_s2",
+   "PKH_p07_c1_s2",
+   "PKH_p07_c1_s3",
+   "PKH_p08_c1_s2",
+   "PKH_p08_c1_s4",
+   "PKH_p11_c2_s2",
+   "PKH_p11_c2_s3",
+   "PKH_p12_c1_s2",
+   "PKH_p16_c1_s2",
+   "PKH_p19_c1_s1",
+   "PKH_p20_c1_s2",
+   "PKH_p23_c1_s2",
+   "PKH_p24_c1_s3",
+   "PKH_p26_c1_s4",
+   "PKH_p29_c1_s1",
+   "PKH_p31_c1_s3",
+   "PKH_p32_c2_s1",
+   "PKH_p34_c1_s1",
+   "PKH_p34_c1_s3",
+   "PKH_p34_c2_s1"
+  ]
+ },
+ "PKH_002": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p07_c1_s2",
+    "PKH_p07_c1_s3",
+    "PKH_p20_c1_s2",
+    "PKH_p12_c1_s2",
+    "PKH_p11_c2_s2",
+    "PKH_p12_c1_s4",
+    "ASPD_p12_c1_s1",
+    "PKH_p19_c1_s1",
+    "ASPD_p06_c1_s1",
+    "ASPD_p03_c1_s1"
+   ],
+   "A": [
+    "PKH_p07_c1_s2",
+    "PKH_p05_c1_s2",
+    "PKH_p26_c1_s4",
+    "PKH_p11_c2_s2",
+    "PKH_p19_c1_s1",
+    "PKH_p34_c2_s1",
+    "PKH_p33_c2_s3",
+    "PKH_p07_c1_s3",
+    "PKH_p08_c2_s3",
+    "PKH_p12_c1_s2"
+   ],
+   "B": [
+    "PKH_p26_c1_s4",
+    "PKH_p07_c1_s2",
+    "PKH_p24_c1_s3",
+    "PKH_p32_c2_s1",
+    "PKH_p26_c1_s2",
+    "PKH_p34_c1_s3",
+    "PKH_p31_c2_s1",
+    "PKH_p24_c1_s1",
+    "PKH_p33_c2_s1",
+    "PKH_p12_c1_s2"
+   ],
+   "C": [
+    "PKH_p07_c1_s2",
+    "PKH_p12_c1_s2",
+    "PKH_p26_c1_s4",
+    "PKH_p07_c1_s3",
+    "PKH_p20_c1_s2",
+    "PKH_p24_c1_s3",
+    "PKH_p32_c2_s1",
+    "PKH_p11_c2_s2",
+    "PKH_p26_c1_s2",
+    "PKH_p12_c1_s4"
+   ],
+   "BM25_fakta": [
+    "PKH_p07_c1_s3",
+    "ASPD_p13_c1_s1",
+    "PKH_p11_c2_s2",
+    "PKH_p16_c1_s2",
+    "PKH_p19_c1_s1"
+   ],
+   "A_fakta": [
+    "PKH_p16_c1_s1",
+    "PKH_p16_c1_s4",
+    "PKH_p16_c1_s2",
+    "PKH_p17_c1_s3",
+    "PKH_p08_c1_s4"
+   ]
+  },
+  "pool": [
+   "PKH_p05_c1_s2",
+   "PKH_p07_c1_s2",
+   "PKH_p07_c1_s3",
+   "PKH_p08_c1_s4",
+   "PKH_p08_c2_s3",
+   "PKH_p11_c2_s2",
+   "PKH_p12_c1_s2",
+   "PKH_p12_c1_s4",
+   "PKH_p16_c1_s1",
+   "PKH_p16_c1_s2",
+   "PKH_p16_c1_s4",
+   "PKH_p17_c1_s3",
+   "PKH_p19_c1_s1",
+   "PKH_p20_c1_s2",
+   "PKH_p24_c1_s1",
+   "PKH_p24_c1_s3",
+   "PKH_p26_c1_s2",
+   "PKH_p26_c1_s4",
+   "PKH_p31_c2_s1",
+   "PKH_p32_c2_s1",
+   "PKH_p33_c2_s1",
+   "PKH_p33_c2_s3",
+   "PKH_p34_c1_s3",
+   "PKH_p34_c2_s1"
+  ]
+ },
+ "PKH_003": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p21_c1_s1",
+    "PKH_p07_c1_s3",
+    "ASPD_p02_c1_s2",
+    "PKH_p08_c2_s1",
+    "PKH_p11_c2_s2",
+    "PKH_p07_c1_s1",
+    "PKH_p07_c1_s2",
+    "ASPD_p03_c1_s2",
+    "ASPD_p16_c1_s4",
+    "PKH_p12_c1_s2"
+   ],
+   "A": [
+    "PKH_p08_c1_s2",
+    "PKH_p34_c2_s1",
+    "PKH_p23_c1_s2",
+    "PKH_p16_c1_s1",
+    "PKH_p34_c1_s1",
+    "PKH_p11_c2_s2",
+    "PKH_p34_c1_s3",
+    "PKH_p20_c1_s2",
+    "PKH_p19_c1_s1",
+    "PKH_p05_c1_s2"
+   ],
+   "B": [
+    "PKH_p23_c1_s3",
+    "PKH_p08_c1_s4",
+    "PKH_p24_c1_s3",
+    "PKH_p08_c2_s1",
+    "PKH_p11_c2_s3",
+    "PKH_p23_c1_s2",
+    "PKH_p23_c1_s1",
+    "PKH_p24_c1_s1",
+    "PKH_p14_c1_s3",
+    "PKH_p12_c1_s2"
+   ],
+   "C": [
+    "PKH_p08_c2_s1",
+    "PKH_p12_c1_s2",
+    "ASPD_p21_c1_s1",
+    "PKH_p23_c1_s3",
+    "PKH_p07_c1_s3",
+    "PKH_p08_c1_s4",
+    "ASPD_p02_c1_s2",
+    "PKH_p24_c1_s3",
+    "PKH_p11_c2_s2",
+    "PKH_p11_c2_s3"
+   ],
+   "BM25_fakta": [
+    "PKH_p08_c1_s2",
+    "PKH_p23_c1_s2",
+    "ASPD_p08_c1_s5",
+    "ASPD_p30_c1_s2",
+    "ASPD_p08_c1_s4"
+   ],
+   "A_fakta": [
+    "PKH_p08_c1_s2",
+    "PKH_p23_c1_s2",
+    "ASPD_p30_c1_s2",
+    "ASPD_p08_c1_s5",
+    "ASPD_p08_c1_s4"
+   ]
+  },
+  "pool": [
+   "PKH_p05_c1_s2",
+   "PKH_p07_c1_s1",
+   "PKH_p07_c1_s2",
+   "PKH_p07_c1_s3",
+   "PKH_p08_c1_s2",
+   "PKH_p08_c1_s4",
+   "PKH_p08_c2_s1",
+   "PKH_p11_c2_s2",
+   "PKH_p11_c2_s3",
+   "PKH_p12_c1_s2",
+   "PKH_p14_c1_s3",
+   "PKH_p16_c1_s1",
+   "PKH_p19_c1_s1",
+   "PKH_p20_c1_s2",
+   "PKH_p23_c1_s1",
+   "PKH_p23_c1_s2",
+   "PKH_p23_c1_s3",
+   "PKH_p24_c1_s1",
+   "PKH_p24_c1_s3",
+   "PKH_p34_c1_s1",
+   "PKH_p34_c1_s3",
+   "PKH_p34_c2_s1"
+  ]
+ },
+ "PKH_004": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p26_c1_s2",
+    "ASPD_p07_c1_s2",
+    "ASPD_p08_c2_s1",
+    "ASPD_p08_c1_s1",
+    "PKH_p08_c1_s4",
+    "PKH_p08_c2_s1",
+    "PKH_p05_c1_s2",
+    "ASPD_p04_c2_s3",
+    "PKH_p24_c1_s2",
+    "PKH_p07_c1_s1"
+   ],
+   "A": [
+    "PKH_p21_c1_s2",
+    "PKH_p08_c1_s2",
+    "PKH_p23_c1_s2",
+    "PKH_p05_c1_s2",
+    "PKH_p26_c1_s5",
+    "PKH_p04_c1_s3",
+    "PKH_p04_c1_s11",
+    "PKH_p33_c1_s3",
+    "PKH_p04_c2_s1",
+    "PKH_p33_c2_s3"
+   ],
+   "B": [
+    "PKH_p24_c1_s2",
+    "PKH_p23_c1_s2",
+    "PKH_p07_c1_s4",
+    "PKH_p04_c1_s6",
+    "PKH_p23_c1_s3",
+    "PKH_p04_c2_s5",
+    "PKH_p04_c2_s4",
+    "PKH_p04_c2_s7",
+    "PKH_p04_c1_s4",
+    "PKH_p31_c1_s1"
+   ],
+   "C": [
+    "PKH_p24_c1_s2",
+    "ASPD_p26_c1_s2",
+    "ASPD_p07_c1_s2",
+    "PKH_p23_c1_s2",
+    "ASPD_p08_c2_s1",
+    "PKH_p07_c1_s4",
+    "ASPD_p08_c1_s1",
+    "PKH_p04_c1_s6",
+    "PKH_p08_c1_s4",
+    "PKH_p23_c1_s3"
+   ],
+   "BM25_fakta": [
+    "PKH_p13_c1_s2",
+    "PKH_p13_c1_s1",
+    "PKH_p31_c2_s1",
+    "PKH_p23_c1_s2",
+    "PKH_p31_c1_s1"
+   ],
+   "A_fakta": [
+    "PKH_p13_c1_s2",
+    "PKH_p13_c1_s1",
+    "PKH_p23_c1_s2",
+    "ASPD_p08_c1_s5",
+    "ASPD_p04_c2_s1"
+   ]
+  },
+  "pool": [
+   "PKH_p04_c1_s11",
+   "PKH_p04_c1_s3",
+   "PKH_p04_c1_s4",
+   "PKH_p04_c1_s6",
+   "PKH_p04_c2_s1",
+   "PKH_p04_c2_s4",
+   "PKH_p04_c2_s5",
+   "PKH_p04_c2_s7",
+   "PKH_p05_c1_s2",
+   "PKH_p07_c1_s1",
+   "PKH_p07_c1_s4",
+   "PKH_p08_c1_s2",
+   "PKH_p08_c1_s4",
+   "PKH_p08_c2_s1",
+   "PKH_p13_c1_s1",
+   "PKH_p13_c1_s2",
+   "PKH_p21_c1_s2",
+   "PKH_p23_c1_s2",
+   "PKH_p23_c1_s3",
+   "PKH_p24_c1_s2",
+   "PKH_p26_c1_s5",
+   "PKH_p31_c1_s1",
+   "PKH_p31_c2_s1",
+   "PKH_p33_c1_s3",
+   "PKH_p33_c2_s3"
+  ]
+ },
+ "PKH_005": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p13_c1_s3",
+    "ASPD_p14_c1_s2",
+    "PKH_p15_c1_s1",
+    "PKH_p08_c2_s2",
+    "PKH_p14_c1_s3",
+    "PKH_p18_c2_s2",
+    "PKH_p14_c1_s1",
+    "ASPD_p10_c1_s1",
+    "PKH_p14_c1_s4",
+    "ASPD_p17_c1_s2"
+   ],
+   "A": [
+    "PKH_p13_c1_s3",
+    "PKH_p15_c1_s1",
+    "PKH_p15_c2_s1",
+    "PKH_p24_c1_s1",
+    "PKH_p24_c1_s2",
+    "PKH_p07_c1_s1",
+    "PKH_p20_c1_s3",
+    "PKH_p33_c1_s1",
+    "PKH_p14_c1_s1",
+    "PKH_p14_c1_s2"
+   ],
+   "B": [
+    "PKH_p31_c2_s1",
+    "PKH_p26_c1_s2",
+    "PKH_p31_c1_s1",
+    "PKH_p26_c1_s5",
+    "PKH_p14_c1_s3",
+    "PKH_p26_c1_s4",
+    "PKH_p14_c1_s5",
+    "PKH_p23_c1_s1",
+    "PKH_p13_c1_s3",
+    "PKH_p08_c2_s2"
+   ],
+   "C": [
+    "PKH_p13_c1_s3",
+    "PKH_p14_c1_s3",
+    "PKH_p08_c2_s2",
+    "PKH_p31_c2_s1",
+    "ASPD_p14_c1_s2",
+    "PKH_p26_c1_s2",
+    "PKH_p15_c1_s1",
+    "PKH_p31_c1_s1",
+    "PKH_p26_c1_s5",
+    "PKH_p18_c2_s2"
+   ],
+   "BM25_fakta": [
+    "PKH_p13_c1_s3",
+    "ASPD_p14_c1_s2",
+    "PKH_p08_c2_s2",
+    "PKH_p14_c1_s4",
+    "PKH_p14_c1_s5"
+   ],
+   "A_fakta": [
+    "ASPD_p14_c1_s2",
+    "PKH_p14_c1_s3",
+    "PKH_p14_c1_s5",
+    "PKH_p13_c1_s3",
+    "ASPD_p06_c1_s4"
+   ]
+  },
+  "pool": [
+   "PKH_p07_c1_s1",
+   "PKH_p08_c2_s2",
+   "PKH_p13_c1_s3",
+   "PKH_p14_c1_s1",
+   "PKH_p14_c1_s2",
+   "PKH_p14_c1_s3",
+   "PKH_p14_c1_s4",
+   "PKH_p14_c1_s5",
+   "PKH_p15_c1_s1",
+   "PKH_p15_c2_s1",
+   "PKH_p18_c2_s2",
+   "PKH_p20_c1_s3",
+   "PKH_p23_c1_s1",
+   "PKH_p24_c1_s1",
+   "PKH_p24_c1_s2",
+   "PKH_p26_c1_s2",
+   "PKH_p26_c1_s4",
+   "PKH_p26_c1_s5",
+   "PKH_p31_c1_s1",
+   "PKH_p31_c2_s1",
+   "PKH_p33_c1_s1"
+  ]
+ },
+ "PKH_006": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p20_c1_s1",
+    "PKH_p11_c2_s3",
+    "PKH_p18_c1_s3",
+    "PKH_p18_c2_s1",
+    "PKH_p11_c2_s2",
+    "PKH_p19_c1_s2",
+    "PKH_p11_c2_s1",
+    "ASPD_p18_c1_s1",
+    "PKH_p12_c1_s2",
+    "PKH_p11_c1_s1"
+   ],
+   "A": [
+    "PKH_p11_c2_s2",
+    "PKH_p20_c1_s2",
+    "PKH_p11_c2_s3",
+    "PKH_p12_c1_s2",
+    "PKH_p11_c2_s1",
+    "PKH_p12_c1_s3",
+    "PKH_p20_c1_s1",
+    "PKH_p16_c1_s2",
+    "PKH_p25_c1_s3",
+    "PKH_p26_c1_s5"
+   ],
+   "B": [
+    "PKH_p24_c1_s3",
+    "PKH_p11_c2_s2",
+    "PKH_p24_c1_s1",
+    "PKH_p12_c1_s2",
+    "PKH_p05_c1_s1",
+    "PKH_p20_c1_s2",
+    "PKH_p14_c1_s4",
+    "PKH_p11_c2_s3",
+    "PKH_p17_c1_s2",
+    "PKH_p22_c1_s1"
+   ],
+   "C": [
+    "PKH_p11_c2_s2",
+    "PKH_p11_c2_s3",
+    "PKH_p12_c1_s2",
+    "PKH_p20_c1_s1",
+    "PKH_p24_c1_s3",
+    "PKH_p18_c1_s3",
+    "PKH_p24_c1_s1",
+    "PKH_p18_c2_s1",
+    "PKH_p05_c1_s1",
+    "PKH_p19_c1_s2"
+   ],
+   "BM25_fakta": [
+    "PKH_p11_c2_s2",
+    "PKH_p16_c1_s2",
+    "ASPD_p11_c1_s2",
+    "ASPD_p16_c1_s2",
+    "PKH_p26_c1_s1"
+   ],
+   "A_fakta": [
+    "PKH_p11_c2_s2",
+    "PKH_p16_c1_s2",
+    "PKH_p27_c1_s1",
+    "PKH_p20_c1_s2",
+    "ASPD_p11_c2_s1"
+   ]
+  },
+  "pool": [
+   "PKH_p05_c1_s1",
+   "PKH_p11_c1_s1",
+   "PKH_p11_c2_s1",
+   "PKH_p11_c2_s2",
+   "PKH_p11_c2_s3",
+   "PKH_p12_c1_s2",
+   "PKH_p12_c1_s3",
+   "PKH_p14_c1_s4",
+   "PKH_p16_c1_s2",
+   "PKH_p17_c1_s2",
+   "PKH_p18_c1_s3",
+   "PKH_p18_c2_s1",
+   "PKH_p19_c1_s2",
+   "PKH_p20_c1_s1",
+   "PKH_p20_c1_s2",
+   "PKH_p22_c1_s1",
+   "PKH_p24_c1_s1",
+   "PKH_p24_c1_s3",
+   "PKH_p25_c1_s3",
+   "PKH_p26_c1_s1",
+   "PKH_p26_c1_s5",
+   "PKH_p27_c1_s1"
+  ]
+ },
+ "PKH_007": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p11_c2_s2",
+    "PKH_p17_c1_s2",
+    "PKH_p12_c1_s2",
+    "PKH_p28_c1_s4",
+    "PKH_p20_c1_s2",
+    "PKH_p34_c2_s1",
+    "PKH_p12_c1_s3",
+    "PKH_p20_c1_s1",
+    "PKH_p31_c1_s3",
+    "PKH_p11_c2_s3"
+   ],
+   "A": [
+    "PKH_p20_c1_s2",
+    "PKH_p11_c2_s2",
+    "PKH_p12_c1_s3",
+    "PKH_p11_c2_s3",
+    "PKH_p16_c1_s3",
+    "PKH_p12_c1_s4",
+    "PKH_p12_c1_s2",
+    "PKH_p11_c2_s1",
+    "PKH_p12_c1_s1",
+    "PKH_p16_c1_s1"
+   ],
+   "B": [
+    "PKH_p11_c2_s2",
+    "PKH_p24_c1_s3",
+    "PKH_p24_c1_s1",
+    "PKH_p20_c1_s2",
+    "PKH_p17_c1_s2",
+    "PKH_p05_c1_s1",
+    "PKH_p16_c1_s2",
+    "PKH_p12_c1_s2",
+    "PKH_p11_c2_s3",
+    "PKH_p19_c1_s1"
+   ],
+   "C": [
+    "PKH_p11_c2_s2",
+    "PKH_p17_c1_s2",
+    "PKH_p20_c1_s2",
+    "PKH_p12_c1_s2",
+    "PKH_p11_c2_s3",
+    "PKH_p24_c1_s3",
+    "PKH_p24_c1_s1",
+    "PKH_p28_c1_s4",
+    "PKH_p34_c2_s1",
+    "PKH_p05_c1_s1"
+   ],
+   "BM25_fakta": [
+    "PKH_p20_c1_s2",
+    "PKH_p30_c1_s1",
+    "PKH_p17_c1_s2",
+    "PKH_p11_c2_s2",
+    "PKH_p26_c1_s4"
+   ],
+   "A_fakta": [
+    "PKH_p20_c1_s2",
+    "PKH_p11_c2_s2",
+    "PKH_p12_c1_s3",
+    "PKH_p10_c1_s4",
+    "ASPD_p15_c1_s1"
+   ]
+  },
+  "pool": [
+   "PKH_p05_c1_s1",
+   "PKH_p10_c1_s4",
+   "PKH_p11_c2_s1",
+   "PKH_p11_c2_s2",
+   "PKH_p11_c2_s3",
+   "PKH_p12_c1_s1",
+   "PKH_p12_c1_s2",
+   "PKH_p12_c1_s3",
+   "PKH_p12_c1_s4",
+   "PKH_p16_c1_s1",
+   "PKH_p16_c1_s2",
+   "PKH_p16_c1_s3",
+   "PKH_p17_c1_s2",
+   "PKH_p19_c1_s1",
+   "PKH_p20_c1_s1",
+   "PKH_p20_c1_s2",
+   "PKH_p24_c1_s1",
+   "PKH_p24_c1_s3",
+   "PKH_p26_c1_s4",
+   "PKH_p28_c1_s4",
+   "PKH_p30_c1_s1",
+   "PKH_p31_c1_s3",
+   "PKH_p34_c2_s1"
+  ]
+ },
+ "PKH_008": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p20_c1_s2",
+    "PKH_p28_c1_s1",
+    "PKH_p16_c1_s3",
+    "PKH_p12_c1_s2",
+    "PKH_p28_c1_s4",
+    "PKH_p11_c2_s2",
+    "PKH_p28_c1_s3",
+    "PKH_p11_c2_s3",
+    "PKH_p11_c1_s1",
+    "ASPD_p26_c1_s2"
+   ],
+   "A": [
+    "PKH_p12_c1_s3",
+    "PKH_p11_c2_s3",
+    "PKH_p28_c1_s1",
+    "PKH_p20_c1_s2",
+    "PKH_p12_c1_s2",
+    "PKH_p28_c1_s4",
+    "PKH_p11_c2_s2",
+    "PKH_p16_c1_s2",
+    "PKH_p28_c1_s2",
+    "PKH_p29_c1_s1"
+   ],
+   "B": [
+    "PKH_p25_c1_s5",
+    "PKH_p31_c2_s1",
+    "PKH_p31_c1_s1",
+    "PKH_p26_c1_s2",
+    "PKH_p23_c1_s1",
+    "PKH_p20_c1_s2",
+    "PKH_p29_c1_s2",
+    "PKH_p25_c1_s3",
+    "PKH_p24_c1_s1",
+    "PKH_p21_c1_s3"
+   ],
+   "C": [
+    "PKH_p20_c1_s2",
+    "PKH_p25_c1_s5",
+    "PKH_p28_c1_s1",
+    "PKH_p31_c2_s1",
+    "PKH_p16_c1_s3",
+    "PKH_p31_c1_s1",
+    "PKH_p12_c1_s2",
+    "PKH_p26_c1_s2",
+    "PKH_p28_c1_s4",
+    "PKH_p23_c1_s1"
+   ],
+   "BM25_fakta": [
+    "PKH_p12_c1_s3",
+    "PKH_p28_c1_s4",
+    "PKH_p11_c2_s1",
+    "PKH_p28_c1_s2",
+    "PKH_p28_c1_s1"
+   ],
+   "A_fakta": [
+    "PKH_p12_c1_s3",
+    "ASPD_p15_c1_s1",
+    "ASPD_p11_c1_s3",
+    "ASPD_p11_c1_s1",
+    "PKH_p11_c2_s1"
+   ]
+  },
+  "pool": [
+   "PKH_p11_c1_s1",
+   "PKH_p11_c2_s1",
+   "PKH_p11_c2_s2",
+   "PKH_p11_c2_s3",
+   "PKH_p12_c1_s2",
+   "PKH_p12_c1_s3",
+   "PKH_p16_c1_s2",
+   "PKH_p16_c1_s3",
+   "PKH_p20_c1_s2",
+   "PKH_p21_c1_s3",
+   "PKH_p23_c1_s1",
+   "PKH_p24_c1_s1",
+   "PKH_p25_c1_s3",
+   "PKH_p25_c1_s5",
+   "PKH_p26_c1_s2",
+   "PKH_p28_c1_s1",
+   "PKH_p28_c1_s2",
+   "PKH_p28_c1_s3",
+   "PKH_p28_c1_s4",
+   "PKH_p29_c1_s1",
+   "PKH_p29_c1_s2",
+   "PKH_p31_c1_s1",
+   "PKH_p31_c2_s1"
+  ]
+ },
+ "PKH_009": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p11_c2_s2",
+    "PKH_p20_c1_s2",
+    "PKH_p12_c1_s2",
+    "PKH_p20_c1_s1",
+    "PKH_p07_c1_s3",
+    "ASPD_p11_c1_s3",
+    "PKH_p19_c1_s2",
+    "ASPD_p18_c1_s1",
+    "PKH_p34_c2_s1",
+    "PKH_p17_c1_s2"
+   ],
+   "A": [
+    "PKH_p11_c2_s2",
+    "PKH_p16_c1_s3",
+    "PKH_p11_c2_s3",
+    "PKH_p12_c1_s2",
+    "PKH_p20_c1_s2",
+    "PKH_p12_c1_s3",
+    "PKH_p11_c2_s1",
+    "PKH_p16_c1_s1",
+    "PKH_p12_c1_s1",
+    "PKH_p12_c1_s4"
+   ],
+   "B": [
+    "PKH_p11_c2_s2",
+    "PKH_p24_c1_s3",
+    "PKH_p11_c2_s3",
+    "PKH_p24_c1_s1",
+    "PKH_p34_c2_s1",
+    "PKH_p14_c1_s4",
+    "PKH_p23_c1_s3",
+    "PKH_p35_c1_s1",
+    "PKH_p20_c1_s1",
+    "PKH_p18_c2_s1"
+   ],
+   "C": [
+    "PKH_p11_c2_s2",
+    "PKH_p20_c1_s1",
+    "PKH_p34_c2_s1",
+    "PKH_p20_c1_s2",
+    "PKH_p24_c1_s3",
+    "PKH_p12_c1_s2",
+    "PKH_p11_c2_s3",
+    "PKH_p24_c1_s1",
+    "PKH_p07_c1_s3",
+    "ASPD_p11_c1_s3"
+   ],
+   "BM25_fakta": [
+    "PKH_p11_c2_s2",
+    "PKH_p20_c1_s2",
+    "PKH_p12_c1_s3",
+    "PKH_p11_c2_s1",
+    "PKH_p16_c1_s3"
+   ],
+   "A_fakta": [
+    "PKH_p11_c2_s2",
+    "PKH_p12_c1_s3",
+    "PKH_p12_c1_s2",
+    "ASPD_p11_c1_s3",
+    "PKH_p15_c1_s4"
+   ]
+  },
+  "pool": [
+   "PKH_p07_c1_s3",
+   "PKH_p11_c2_s1",
+   "PKH_p11_c2_s2",
+   "PKH_p11_c2_s3",
+   "PKH_p12_c1_s1",
+   "PKH_p12_c1_s2",
+   "PKH_p12_c1_s3",
+   "PKH_p12_c1_s4",
+   "PKH_p14_c1_s4",
+   "PKH_p15_c1_s4",
+   "PKH_p16_c1_s1",
+   "PKH_p16_c1_s3",
+   "PKH_p17_c1_s2",
+   "PKH_p18_c2_s1",
+   "PKH_p19_c1_s2",
+   "PKH_p20_c1_s1",
+   "PKH_p20_c1_s2",
+   "PKH_p23_c1_s3",
+   "PKH_p24_c1_s1",
+   "PKH_p24_c1_s3",
+   "PKH_p34_c2_s1",
+   "PKH_p35_c1_s1"
+  ]
+ },
+ "PKH_010": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p07_c1_s2",
+    "ASPD_p26_c1_s2",
+    "PKH_p07_c1_s3",
+    "PKH_p16_c1_s4",
+    "PKH_p29_c1_s3",
+    "PKH_p34_c2_s1",
+    "PKH_p24_c1_s3",
+    "PKH_p28_c1_s3",
+    "PKH_p17_c1_s3",
+    "PKH_p14_c1_s4"
+   ],
+   "A": [
+    "PKH_p34_c2_s1",
+    "PKH_p19_c1_s1",
+    "PKH_p07_c1_s2",
+    "PKH_p31_c1_s3",
+    "PKH_p11_c2_s2",
+    "PKH_p20_c1_s2",
+    "PKH_p08_c2_s1",
+    "PKH_p16_c1_s3",
+    "PKH_p16_c1_s1",
+    "PKH_p11_c2_s3"
+   ],
+   "B": [
+    "PKH_p34_c2_s1",
+    "PKH_p24_c1_s3",
+    "PKH_p11_c2_s2",
+    "PKH_p24_c1_s1",
+    "PKH_p23_c1_s3",
+    "PKH_p19_c1_s1",
+    "PKH_p31_c1_s3",
+    "PKH_p05_c1_s1",
+    "PKH_p11_c2_s3",
+    "PKH_p14_c1_s4"
+   ],
+   "C": [
+    "PKH_p34_c2_s1",
+    "PKH_p24_c1_s3",
+    "PKH_p14_c1_s4",
+    "PKH_p07_c1_s2",
+    "ASPD_p26_c1_s2",
+    "PKH_p07_c1_s3",
+    "PKH_p11_c2_s2",
+    "PKH_p16_c1_s4",
+    "PKH_p24_c1_s1",
+    "PKH_p29_c1_s3"
+   ],
+   "BM25_fakta": [
+    "PKH_p19_c1_s1",
+    "PKH_p31_c1_s3",
+    "PKH_p34_c2_s1",
+    "PKH_p19_c1_s2",
+    "ASPD_p26_c1_s3"
+   ],
+   "A_fakta": [
+    "PKH_p19_c1_s2",
+    "PKH_p31_c1_s3",
+    "PKH_p19_c1_s1",
+    "PKH_p07_c1_s3",
+    "PKH_p16_c1_s3"
+   ]
+  },
+  "pool": [
+   "PKH_p05_c1_s1",
+   "PKH_p07_c1_s2",
+   "PKH_p07_c1_s3",
+   "PKH_p08_c2_s1",
+   "PKH_p11_c2_s2",
+   "PKH_p11_c2_s3",
+   "PKH_p14_c1_s4",
+   "PKH_p16_c1_s1",
+   "PKH_p16_c1_s3",
+   "PKH_p16_c1_s4",
+   "PKH_p17_c1_s3",
+   "PKH_p19_c1_s1",
+   "PKH_p19_c1_s2",
+   "PKH_p20_c1_s2",
+   "PKH_p23_c1_s3",
+   "PKH_p24_c1_s1",
+   "PKH_p24_c1_s3",
+   "PKH_p28_c1_s3",
+   "PKH_p29_c1_s3",
+   "PKH_p31_c1_s3",
+   "PKH_p34_c2_s1"
+  ]
+ },
+ "ASPD_001": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p12_c1_s2",
+    "ASPD_p26_c1_s2",
+    "ASPD_p17_c1_s3",
+    "ASPD_p09_c1_s4",
+    "ASPD_p18_c1_s3",
+    "ASPD_p09_c1_s3",
+    "ASPD_p13_c1_s1",
+    "ASPD_p30_c1_s2",
+    "ASPD_p20_c1_s1",
+    "ASPD_p13_c1_s2"
+   ],
+   "A": [
+    "ASPD_p08_c1_s1",
+    "ASPD_p16_c1_s2",
+    "ASPD_p23_c1_s1",
+    "ASPD_p08_c1_s3",
+    "ASPD_p07_c1_s3",
+    "ASPD_p07_c1_s1",
+    "ASPD_p09_c1_s6",
+    "ASPD_p13_c1_s1",
+    "ASPD_p29_c1_s1",
+    "ASPD_p08_c1_s2"
+   ],
+   "B": [
+    "ASPD_p13_c1_s1",
+    "ASPD_p13_c2_s1",
+    "ASPD_p09_c1_s1",
+    "ASPD_p08_c1_s3",
+    "ASPD_p09_c1_s2",
+    "ASPD_p12_c1_s1",
+    "ASPD_p19_c1_s1",
+    "ASPD_p19_c2_s1",
+    "ASPD_p08_c1_s1",
+    "ASPD_p15_c1_s2"
+   ],
+   "C": [
+    "ASPD_p13_c1_s1",
+    "ASPD_p12_c1_s2",
+    "ASPD_p26_c1_s2",
+    "ASPD_p13_c2_s1",
+    "ASPD_p17_c1_s3",
+    "ASPD_p09_c1_s1",
+    "ASPD_p09_c1_s4",
+    "ASPD_p08_c1_s3",
+    "ASPD_p18_c1_s3",
+    "ASPD_p09_c1_s2"
+   ],
+   "BM25_fakta": [
+    "ASPD_p08_c1_s1",
+    "PKH_p34_c1_s1",
+    "ASPD_p26_c1_s3",
+    "ASPD_p27_c1_s3",
+    "PKH_p32_c1_s1"
+   ],
+   "A_fakta": [
+    "PKH_p05_c1_s2",
+    "PKH_p04_c2_s7",
+    "PKH_p32_c1_s3",
+    "PKH_p04_c1_s6",
+    "PKH_p34_c1_s1"
+   ]
+  },
+  "pool": [
+   "ASPD_p07_c1_s1",
+   "ASPD_p07_c1_s3",
+   "ASPD_p08_c1_s1",
+   "ASPD_p08_c1_s2",
+   "ASPD_p08_c1_s3",
+   "ASPD_p09_c1_s1",
+   "ASPD_p09_c1_s2",
+   "ASPD_p09_c1_s3",
+   "ASPD_p09_c1_s4",
+   "ASPD_p09_c1_s6",
+   "ASPD_p12_c1_s1",
+   "ASPD_p12_c1_s2",
+   "ASPD_p13_c1_s1",
+   "ASPD_p13_c1_s2",
+   "ASPD_p13_c2_s1",
+   "ASPD_p15_c1_s2",
+   "ASPD_p16_c1_s2",
+   "ASPD_p17_c1_s3",
+   "ASPD_p18_c1_s3",
+   "ASPD_p19_c1_s1",
+   "ASPD_p19_c2_s1",
+   "ASPD_p20_c1_s1",
+   "ASPD_p23_c1_s1",
+   "ASPD_p26_c1_s2",
+   "ASPD_p26_c1_s3",
+   "ASPD_p27_c1_s3",
+   "ASPD_p29_c1_s1",
+   "ASPD_p30_c1_s2"
+  ]
+ },
+ "ASPD_002": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p07_c1_s2",
+    "ASPD_p12_c1_s1",
+    "ASPD_p11_c1_s4",
+    "ASPD_p16_c1_s2",
+    "ASPD_p09_c1_s2",
+    "ASPD_p16_c1_s4",
+    "PKH_p19_c1_s1",
+    "ASPD_p16_c1_s1",
+    "ASPD_p09_c1_s3",
+    "ASPD_p13_c1_s1"
+   ],
+   "A": [
+    "ASPD_p16_c1_s2",
+    "ASPD_p08_c1_s1",
+    "ASPD_p16_c1_s1",
+    "ASPD_p08_c1_s2",
+    "ASPD_p07_c1_s1",
+    "ASPD_p07_c1_s3",
+    "ASPD_p08_c1_s3",
+    "ASPD_p19_c1_s1",
+    "ASPD_p23_c1_s2",
+    "ASPD_p18_c1_s4"
+   ],
+   "B": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p08_c1_s2",
+    "ASPD_p16_c1_s2",
+    "ASPD_p13_c1_s1",
+    "ASPD_p09_c1_s2",
+    "ASPD_p13_c2_s1",
+    "ASPD_p15_c1_s2",
+    "ASPD_p08_c1_s3",
+    "ASPD_p11_c1_s4",
+    "ASPD_p16_c1_s4"
+   ],
+   "C": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p16_c1_s2",
+    "ASPD_p09_c1_s2",
+    "ASPD_p11_c1_s4",
+    "ASPD_p13_c1_s1",
+    "ASPD_p16_c1_s4",
+    "ASPD_p07_c1_s2",
+    "ASPD_p08_c1_s2",
+    "ASPD_p13_c2_s1",
+    "PKH_p19_c1_s1"
+   ],
+   "BM25_fakta": [
+    "ASPD_p08_c1_s2",
+    "ASPD_p15_c1_s2",
+    "ASPD_p11_c1_s3",
+    "ASPD_p09_c2_s1",
+    "ASPD_p12_c1_s1"
+   ],
+   "A_fakta": [
+    "ASPD_p08_c1_s2",
+    "ASPD_p09_c2_s1",
+    "ASPD_p19_c2_s1",
+    "ASPD_p13_c2_s1",
+    "ASPD_p20_c1_s3"
+   ]
+  },
+  "pool": [
+   "ASPD_p07_c1_s1",
+   "ASPD_p07_c1_s2",
+   "ASPD_p07_c1_s3",
+   "ASPD_p08_c1_s1",
+   "ASPD_p08_c1_s2",
+   "ASPD_p08_c1_s3",
+   "ASPD_p09_c1_s2",
+   "ASPD_p09_c1_s3",
+   "ASPD_p09_c2_s1",
+   "ASPD_p11_c1_s3",
+   "ASPD_p11_c1_s4",
+   "ASPD_p12_c1_s1",
+   "ASPD_p13_c1_s1",
+   "ASPD_p13_c2_s1",
+   "ASPD_p15_c1_s2",
+   "ASPD_p16_c1_s1",
+   "ASPD_p16_c1_s2",
+   "ASPD_p16_c1_s4",
+   "ASPD_p18_c1_s4",
+   "ASPD_p19_c1_s1",
+   "ASPD_p19_c2_s1",
+   "ASPD_p20_c1_s3",
+   "ASPD_p23_c1_s2"
+  ]
+ },
+ "ASPD_003": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p21_c1_s1",
+    "ASPD_p26_c1_s4",
+    "ASPD_p13_c2_s1",
+    "ASPD_p13_c1_s1",
+    "ASPD_p07_c1_s2",
+    "ASPD_p30_c1_s2",
+    "ASPD_p08_c1_s4",
+    "ASPD_p18_c1_s1",
+    "ASPD_p02_c1_s1",
+    "ASPD_p28_c1_s1"
+   ],
+   "A": [
+    "ASPD_p08_c1_s5",
+    "ASPD_p13_c1_s1",
+    "ASPD_p28_c1_s1",
+    "ASPD_p30_c1_s2",
+    "ASPD_p10_c1_s3",
+    "ASPD_p12_c1_s3",
+    "ASPD_p13_c2_s1",
+    "ASPD_p25_c1_s2",
+    "ASPD_p04_c2_s2",
+    "ASPD_p08_c1_s4"
+   ],
+   "B": [
+    "ASPD_p08_c1_s4",
+    "ASPD_p08_c1_s5",
+    "ASPD_p25_c1_s2",
+    "ASPD_p04_c2_s2",
+    "ASPD_p30_c1_s2",
+    "ASPD_p14_c1_s4",
+    "ASPD_p13_c2_s1",
+    "ASPD_p12_c1_s1",
+    "ASPD_p12_c1_s2",
+    "ASPD_p08_c1_s3"
+   ],
+   "C": [
+    "ASPD_p08_c1_s4",
+    "ASPD_p13_c2_s1",
+    "ASPD_p30_c1_s2",
+    "ASPD_p21_c1_s1",
+    "ASPD_p26_c1_s4",
+    "ASPD_p08_c1_s5",
+    "ASPD_p25_c1_s2",
+    "ASPD_p13_c1_s1",
+    "ASPD_p04_c2_s2",
+    "ASPD_p07_c1_s2"
+   ],
+   "BM25_fakta": [
+    "ASPD_p08_c1_s5",
+    "ASPD_p08_c1_s4",
+    "PKH_p08_c1_s2",
+    "ASPD_p30_c1_s2",
+    "PKH_p23_c1_s2"
+   ],
+   "A_fakta": [
+    "ASPD_p08_c1_s5",
+    "PKH_p08_c1_s2",
+    "ASPD_p30_c1_s2",
+    "PKH_p23_c1_s2",
+    "PKH_p13_c1_s2"
+   ]
+  },
+  "pool": [
+   "ASPD_p02_c1_s1",
+   "ASPD_p04_c2_s2",
+   "ASPD_p07_c1_s2",
+   "ASPD_p08_c1_s3",
+   "ASPD_p08_c1_s4",
+   "ASPD_p08_c1_s5",
+   "ASPD_p10_c1_s3",
+   "ASPD_p12_c1_s1",
+   "ASPD_p12_c1_s2",
+   "ASPD_p12_c1_s3",
+   "ASPD_p13_c1_s1",
+   "ASPD_p13_c2_s1",
+   "ASPD_p14_c1_s4",
+   "ASPD_p18_c1_s1",
+   "ASPD_p21_c1_s1",
+   "ASPD_p25_c1_s2",
+   "ASPD_p26_c1_s4",
+   "ASPD_p28_c1_s1",
+   "ASPD_p30_c1_s2"
+  ]
+ },
+ "ASPD_004": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p06_c1_s2",
+    "ASPD_p06_c1_s3",
+    "ASPD_p08_c2_s1",
+    "ASPD_p07_c1_s4",
+    "ASPD_p06_c1_s1",
+    "ASPD_p17_c1_s2",
+    "ASPD_p05_c1_s2",
+    "ASPD_p07_c1_s3",
+    "ASPD_p09_c1_s4",
+    "ASPD_p06_c1_s4"
+   ],
+   "A": [
+    "ASPD_p09_c1_s3",
+    "ASPD_p09_c1_s5",
+    "ASPD_p09_c1_s6",
+    "ASPD_p10_c1_s1",
+    "ASPD_p07_c1_s3",
+    "ASPD_p09_c1_s4",
+    "ASPD_p06_c1_s4",
+    "ASPD_p08_c1_s4",
+    "ASPD_p06_c1_s3",
+    "ASPD_p18_c1_s2"
+   ],
+   "B": [
+    "ASPD_p07_c1_s4",
+    "ASPD_p09_c1_s6",
+    "ASPD_p30_c1_s2",
+    "ASPD_p08_c1_s4",
+    "ASPD_p07_c1_s3",
+    "ASPD_p08_c1_s5",
+    "ASPD_p10_c1_s1",
+    "ASPD_p18_c1_s2",
+    "ASPD_p17_c1_s4",
+    "ASPD_p17_c1_s1"
+   ],
+   "C": [
+    "ASPD_p07_c1_s4",
+    "ASPD_p07_c1_s3",
+    "ASPD_p06_c1_s2",
+    "ASPD_p06_c1_s3",
+    "ASPD_p09_c1_s6",
+    "ASPD_p08_c2_s1",
+    "ASPD_p30_c1_s2",
+    "ASPD_p08_c1_s4",
+    "ASPD_p06_c1_s1",
+    "ASPD_p17_c1_s2"
+   ],
+   "BM25_fakta": [
+    "ASPD_p09_c1_s4",
+    "ASPD_p09_c1_s3",
+    "ASPD_p07_c1_s3",
+    "ASPD_p08_c1_s4",
+    "ASPD_p17_c1_s3"
+   ],
+   "A_fakta": [
+    "ASPD_p09_c1_s3",
+    "ASPD_p08_c1_s4",
+    "ASPD_p09_c1_s4",
+    "ASPD_p14_c1_s2",
+    "ASPD_p04_c1_s2"
+   ]
+  },
+  "pool": [
+   "ASPD_p04_c1_s2",
+   "ASPD_p05_c1_s2",
+   "ASPD_p06_c1_s1",
+   "ASPD_p06_c1_s2",
+   "ASPD_p06_c1_s3",
+   "ASPD_p06_c1_s4",
+   "ASPD_p07_c1_s3",
+   "ASPD_p07_c1_s4",
+   "ASPD_p08_c1_s4",
+   "ASPD_p08_c1_s5",
+   "ASPD_p08_c2_s1",
+   "ASPD_p09_c1_s3",
+   "ASPD_p09_c1_s4",
+   "ASPD_p09_c1_s5",
+   "ASPD_p09_c1_s6",
+   "ASPD_p10_c1_s1",
+   "ASPD_p14_c1_s2",
+   "ASPD_p17_c1_s1",
+   "ASPD_p17_c1_s2",
+   "ASPD_p17_c1_s3",
+   "ASPD_p17_c1_s4",
+   "ASPD_p18_c1_s2",
+   "ASPD_p30_c1_s2"
+  ]
+ },
+ "ASPD_005": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p20_c1_s3",
+    "ASPD_p09_c2_s1",
+    "ASPD_p09_c1_s2",
+    "ASPD_p09_c1_s4",
+    "ASPD_p17_c1_s3",
+    "ASPD_p10_c1_s2",
+    "ASPD_p10_c2_s1",
+    "ASPD_p07_c1_s4",
+    "ASPD_p17_c1_s4",
+    "ASPD_p19_c2_s1"
+   ],
+   "A": [
+    "ASPD_p09_c1_s2",
+    "ASPD_p20_c1_s3",
+    "ASPD_p25_c1_s2",
+    "ASPD_p25_c1_s1",
+    "ASPD_p09_c2_s1",
+    "ASPD_p10_c1_s2",
+    "ASPD_p19_c2_s1",
+    "ASPD_p12_c1_s4",
+    "ASPD_p26_c1_s5",
+    "ASPD_p18_c1_s4"
+   ],
+   "B": [
+    "ASPD_p09_c1_s2",
+    "ASPD_p13_c2_s1",
+    "ASPD_p21_c1_s2",
+    "ASPD_p12_c1_s1",
+    "ASPD_p26_c1_s4",
+    "ASPD_p19_c2_s1",
+    "ASPD_p11_c1_s4",
+    "ASPD_p19_c1_s4",
+    "ASPD_p18_c1_s3",
+    "ASPD_p18_c1_s4"
+   ],
+   "C": [
+    "ASPD_p09_c1_s2",
+    "ASPD_p19_c2_s1",
+    "ASPD_p20_c1_s3",
+    "ASPD_p09_c2_s1",
+    "ASPD_p13_c2_s1",
+    "ASPD_p21_c1_s2",
+    "ASPD_p09_c1_s4",
+    "ASPD_p12_c1_s1",
+    "ASPD_p17_c1_s3",
+    "ASPD_p26_c1_s4"
+   ],
+   "BM25_fakta": [
+    "ASPD_p09_c1_s3",
+    "ASPD_p07_c1_s3",
+    "ASPD_p09_c1_s2",
+    "ASPD_p10_c1_s1",
+    "ASPD_p09_c2_s1"
+   ],
+   "A_fakta": [
+    "ASPD_p09_c1_s3",
+    "ASPD_p19_c2_s1",
+    "ASPD_p09_c1_s2",
+    "ASPD_p17_c1_s4",
+    "ASPD_p08_c1_s2"
+   ]
+  },
+  "pool": [
+   "ASPD_p07_c1_s3",
+   "ASPD_p07_c1_s4",
+   "ASPD_p08_c1_s2",
+   "ASPD_p09_c1_s2",
+   "ASPD_p09_c1_s3",
+   "ASPD_p09_c1_s4",
+   "ASPD_p09_c2_s1",
+   "ASPD_p10_c1_s1",
+   "ASPD_p10_c1_s2",
+   "ASPD_p10_c2_s1",
+   "ASPD_p11_c1_s4",
+   "ASPD_p12_c1_s1",
+   "ASPD_p12_c1_s4",
+   "ASPD_p13_c2_s1",
+   "ASPD_p17_c1_s3",
+   "ASPD_p17_c1_s4",
+   "ASPD_p18_c1_s3",
+   "ASPD_p18_c1_s4",
+   "ASPD_p19_c1_s4",
+   "ASPD_p19_c2_s1",
+   "ASPD_p20_c1_s3",
+   "ASPD_p21_c1_s2",
+   "ASPD_p25_c1_s1",
+   "ASPD_p25_c1_s2",
+   "ASPD_p26_c1_s4",
+   "ASPD_p26_c1_s5"
+  ]
+ },
+ "ASPD_006": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p25_c1_s4",
+    "ASPD_p10_c1_s3",
+    "PKH_p25_c1_s3",
+    "PKH_p14_c1_s4",
+    "PKH_p15_c1_s3",
+    "ASPD_p15_c1_s1",
+    "PKH_p25_c1_s2",
+    "PKH_p11_c2_s1",
+    "ASPD_p18_c1_s3",
+    "ASPD_p10_c1_s2"
+   ],
+   "A": [
+    "ASPD_p10_c1_s3",
+    "ASPD_p10_c1_s2",
+    "ASPD_p12_c1_s2",
+    "ASPD_p13_c1_s2",
+    "ASPD_p17_c1_s1",
+    "ASPD_p13_c1_s3",
+    "ASPD_p12_c1_s3",
+    "ASPD_p13_c1_s4",
+    "ASPD_p10_c2_s1",
+    "ASPD_p16_c1_s4"
+   ],
+   "B": [
+    "ASPD_p12_c1_s2",
+    "ASPD_p10_c1_s3",
+    "ASPD_p12_c1_s1",
+    "ASPD_p16_c1_s4",
+    "ASPD_p16_c2_s1",
+    "ASPD_p14_c1_s4",
+    "ASPD_p18_c1_s3",
+    "ASPD_p08_c1_s5",
+    "ASPD_p17_c1_s1",
+    "ASPD_p16_c1_s3"
+   ],
+   "C": [
+    "ASPD_p10_c1_s3",
+    "ASPD_p18_c1_s3",
+    "PKH_p25_c1_s4",
+    "ASPD_p12_c1_s2",
+    "PKH_p25_c1_s3",
+    "ASPD_p12_c1_s1",
+    "PKH_p14_c1_s4",
+    "ASPD_p16_c1_s4",
+    "PKH_p15_c1_s3",
+    "ASPD_p16_c2_s1"
+   ],
+   "BM25_fakta": [
+    "ASPD_p10_c1_s3",
+    "PKH_p25_c1_s4",
+    "ASPD_p10_c1_s2",
+    "PKH_p14_c1_s4",
+    "ASPD_p14_c1_s2"
+   ],
+   "A_fakta": [
+    "PKH_p25_c1_s4",
+    "ASPD_p10_c1_s3",
+    "PKH_p28_c1_s4",
+    "PKH_p28_c1_s2",
+    "PKH_p25_c1_s5"
+   ]
+  },
+  "pool": [
+   "ASPD_p08_c1_s5",
+   "ASPD_p10_c1_s2",
+   "ASPD_p10_c1_s3",
+   "ASPD_p10_c2_s1",
+   "ASPD_p12_c1_s1",
+   "ASPD_p12_c1_s2",
+   "ASPD_p12_c1_s3",
+   "ASPD_p13_c1_s2",
+   "ASPD_p13_c1_s3",
+   "ASPD_p13_c1_s4",
+   "ASPD_p14_c1_s2",
+   "ASPD_p14_c1_s4",
+   "ASPD_p15_c1_s1",
+   "ASPD_p16_c1_s3",
+   "ASPD_p16_c1_s4",
+   "ASPD_p16_c2_s1",
+   "ASPD_p17_c1_s1",
+   "ASPD_p18_c1_s3"
+  ]
+ },
+ "ASPD_007": {
+  "peringkat": {
+   "BM25": [
+    "PKH_p20_c1_s1",
+    "PKH_p20_c1_s2",
+    "PKH_p11_c2_s2",
+    "ASPD_p12_c1_s1",
+    "PKH_p18_c2_s2",
+    "ASPD_p17_c1_s2",
+    "ASPD_p14_c1_s4",
+    "ASPD_p18_c1_s2",
+    "ASPD_p25_c1_s1",
+    "ASPD_p14_c1_s2"
+   ],
+   "A": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p18_c1_s1",
+    "ASPD_p10_c1_s3",
+    "ASPD_p06_c2_s1",
+    "ASPD_p14_c1_s4",
+    "ASPD_p18_c1_s4",
+    "ASPD_p13_c1_s2",
+    "ASPD_p10_c1_s2",
+    "ASPD_p13_c2_s1",
+    "ASPD_p10_c2_s1"
+   ],
+   "B": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p16_c1_s4",
+    "ASPD_p11_c1_s4",
+    "ASPD_p11_c1_s3",
+    "ASPD_p13_c1_s1",
+    "ASPD_p12_c1_s3",
+    "ASPD_p14_c1_s4",
+    "ASPD_p12_c1_s2",
+    "ASPD_p16_c1_s3",
+    "ASPD_p16_c2_s1"
+   ],
+   "C": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p14_c1_s4",
+    "PKH_p20_c1_s1",
+    "PKH_p20_c1_s2",
+    "ASPD_p16_c1_s4",
+    "PKH_p11_c2_s2",
+    "ASPD_p11_c1_s4",
+    "ASPD_p11_c1_s3",
+    "PKH_p18_c2_s2",
+    "ASPD_p13_c1_s1"
+   ],
+   "BM25_fakta": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p11_c1_s4",
+    "PKH_p12_c1_s3",
+    "PKH_p11_c2_s2",
+    "PKH_p16_c1_s4"
+   ],
+   "A_fakta": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p13_c2_s1",
+    "ASPD_p06_c2_s1",
+    "ASPD_p15_c1_s2",
+    "ASPD_p13_c1_s4"
+   ]
+  },
+  "pool": [
+   "ASPD_p06_c2_s1",
+   "ASPD_p10_c1_s2",
+   "ASPD_p10_c1_s3",
+   "ASPD_p10_c2_s1",
+   "ASPD_p11_c1_s3",
+   "ASPD_p11_c1_s4",
+   "ASPD_p12_c1_s1",
+   "ASPD_p12_c1_s2",
+   "ASPD_p12_c1_s3",
+   "ASPD_p13_c1_s1",
+   "ASPD_p13_c1_s2",
+   "ASPD_p13_c1_s4",
+   "ASPD_p13_c2_s1",
+   "ASPD_p14_c1_s2",
+   "ASPD_p14_c1_s4",
+   "ASPD_p15_c1_s2",
+   "ASPD_p16_c1_s3",
+   "ASPD_p16_c1_s4",
+   "ASPD_p16_c2_s1",
+   "ASPD_p17_c1_s2",
+   "ASPD_p18_c1_s1",
+   "ASPD_p18_c1_s2",
+   "ASPD_p18_c1_s4",
+   "ASPD_p25_c1_s1"
+  ]
+ },
+ "ASPD_008": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p17_c1_s2",
+    "ASPD_p26_c2_s1",
+    "ASPD_p10_c1_s1",
+    "ASPD_p09_c1_s4",
+    "ASPD_p08_c1_s4",
+    "ASPD_p13_c2_s1",
+    "ASPD_p12_c1_s2",
+    "ASPD_p17_c1_s3",
+    "ASPD_p19_c2_s1",
+    "ASPD_p30_c1_s2"
+   ],
+   "A": [
+    "ASPD_p12_c1_s2",
+    "ASPD_p12_c1_s3",
+    "ASPD_p15_c1_s2",
+    "ASPD_p13_c1_s1",
+    "ASPD_p08_c2_s1",
+    "ASPD_p13_c1_s3",
+    "ASPD_p14_c2_s1",
+    "ASPD_p30_c1_s2",
+    "ASPD_p13_c2_s1",
+    "ASPD_p14_c1_s1"
+   ],
+   "B": [
+    "ASPD_p13_c1_s1",
+    "ASPD_p12_c1_s2",
+    "ASPD_p12_c1_s3",
+    "ASPD_p16_c1_s4",
+    "ASPD_p26_c1_s3",
+    "ASPD_p27_c1_s4",
+    "ASPD_p13_c1_s3",
+    "ASPD_p16_c1_s2",
+    "ASPD_p12_c1_s1",
+    "ASPD_p08_c2_s1"
+   ],
+   "C": [
+    "ASPD_p12_c1_s2",
+    "ASPD_p17_c1_s2",
+    "ASPD_p13_c1_s1",
+    "ASPD_p26_c2_s1",
+    "ASPD_p10_c1_s1",
+    "ASPD_p12_c1_s3",
+    "ASPD_p09_c1_s4",
+    "ASPD_p16_c1_s4",
+    "ASPD_p08_c1_s4",
+    "ASPD_p26_c1_s3"
+   ],
+   "BM25_fakta": [
+    "ASPD_p12_c1_s2",
+    "ASPD_p13_c1_s1",
+    "ASPD_p12_c1_s3",
+    "PKH_p26_c1_s4",
+    "ASPD_p30_c1_s2"
+   ],
+   "A_fakta": [
+    "ASPD_p13_c1_s1",
+    "ASPD_p12_c1_s2",
+    "ASPD_p12_c1_s3",
+    "ASPD_p30_c1_s2",
+    "ASPD_p08_c1_s5"
+   ]
+  },
+  "pool": [
+   "ASPD_p08_c1_s4",
+   "ASPD_p08_c1_s5",
+   "ASPD_p08_c2_s1",
+   "ASPD_p09_c1_s4",
+   "ASPD_p10_c1_s1",
+   "ASPD_p12_c1_s1",
+   "ASPD_p12_c1_s2",
+   "ASPD_p12_c1_s3",
+   "ASPD_p13_c1_s1",
+   "ASPD_p13_c1_s3",
+   "ASPD_p13_c2_s1",
+   "ASPD_p14_c1_s1",
+   "ASPD_p14_c2_s1",
+   "ASPD_p15_c1_s2",
+   "ASPD_p16_c1_s2",
+   "ASPD_p16_c1_s4",
+   "ASPD_p17_c1_s2",
+   "ASPD_p17_c1_s3",
+   "ASPD_p19_c2_s1",
+   "ASPD_p26_c1_s3",
+   "ASPD_p26_c2_s1",
+   "ASPD_p27_c1_s4",
+   "ASPD_p30_c1_s2"
+  ]
+ },
+ "ASPD_009": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p29_c1_s1",
+    "ASPD_p09_c1_s3",
+    "ASPD_p25_c1_s1",
+    "ASPD_p04_c1_s1",
+    "ASPD_p07_c1_s2",
+    "PKH_p12_c1_s3",
+    "PKH_p11_c2_s2",
+    "ASPD_p12_c1_s1",
+    "PKH_p20_c1_s2",
+    "ASPD_p09_c1_s4"
+   ],
+   "A": [
+    "ASPD_p12_c1_s3",
+    "ASPD_p13_c1_s1",
+    "ASPD_p29_c1_s1",
+    "ASPD_p09_c1_s1",
+    "ASPD_p13_c1_s4",
+    "ASPD_p08_c1_s1",
+    "ASPD_p16_c1_s2",
+    "ASPD_p13_c1_s3",
+    "ASPD_p16_c1_s3",
+    "ASPD_p26_c1_s3"
+   ],
+   "B": [
+    "ASPD_p13_c1_s1",
+    "ASPD_p12_c1_s3",
+    "ASPD_p12_c1_s1",
+    "ASPD_p26_c1_s3",
+    "ASPD_p12_c1_s2",
+    "ASPD_p16_c1_s2",
+    "ASPD_p13_c2_s1",
+    "ASPD_p16_c1_s4",
+    "ASPD_p08_c2_s1",
+    "ASPD_p13_c1_s3"
+   ],
+   "C": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p29_c1_s1",
+    "ASPD_p13_c1_s1",
+    "ASPD_p09_c1_s3",
+    "ASPD_p12_c1_s3",
+    "ASPD_p25_c1_s1",
+    "ASPD_p04_c1_s1",
+    "ASPD_p26_c1_s3",
+    "ASPD_p07_c1_s2",
+    "ASPD_p12_c1_s2"
+   ],
+   "BM25_fakta": [
+    "ASPD_p16_c1_s3",
+    "PKH_p19_c1_s1",
+    "ASPD_p16_c1_s2",
+    "ASPD_p27_c1_s3",
+    "ASPD_p26_c1_s3"
+   ],
+   "A_fakta": [
+    "ASPD_p16_c1_s3",
+    "PKH_p16_c1_s3",
+    "PKH_p11_c2_s2",
+    "PKH_p19_c1_s1",
+    "PKH_p27_c1_s4"
+   ]
+  },
+  "pool": [
+   "ASPD_p04_c1_s1",
+   "ASPD_p07_c1_s2",
+   "ASPD_p08_c1_s1",
+   "ASPD_p08_c2_s1",
+   "ASPD_p09_c1_s1",
+   "ASPD_p09_c1_s3",
+   "ASPD_p09_c1_s4",
+   "ASPD_p12_c1_s1",
+   "ASPD_p12_c1_s2",
+   "ASPD_p12_c1_s3",
+   "ASPD_p13_c1_s1",
+   "ASPD_p13_c1_s3",
+   "ASPD_p13_c1_s4",
+   "ASPD_p13_c2_s1",
+   "ASPD_p16_c1_s2",
+   "ASPD_p16_c1_s3",
+   "ASPD_p16_c1_s4",
+   "ASPD_p25_c1_s1",
+   "ASPD_p26_c1_s3",
+   "ASPD_p27_c1_s3",
+   "ASPD_p29_c1_s1"
+  ]
+ },
+ "ASPD_010": {
+  "peringkat": {
+   "BM25": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p13_c1_s2",
+    "ASPD_p11_c1_s3",
+    "PKH_p20_c1_s2",
+    "PKH_p11_c2_s2",
+    "PKH_p31_c1_s3",
+    "ASPD_p20_c1_s3",
+    "ASPD_p08_c1_s1",
+    "ASPD_p18_c1_s1",
+    "ASPD_p17_c1_s2"
+   ],
+   "A": [
+    "ASPD_p16_c1_s3",
+    "ASPD_p13_c1_s2",
+    "ASPD_p13_c1_s3",
+    "ASPD_p18_c1_s4",
+    "ASPD_p13_c1_s1",
+    "ASPD_p20_c1_s3",
+    "ASPD_p23_c1_s2",
+    "ASPD_p12_c1_s1",
+    "ASPD_p13_c1_s4",
+    "ASPD_p19_c1_s3"
+   ],
+   "B": [
+    "ASPD_p16_c1_s3",
+    "ASPD_p16_c1_s4",
+    "ASPD_p09_c1_s2",
+    "ASPD_p13_c1_s1",
+    "ASPD_p12_c1_s1",
+    "ASPD_p12_c1_s3",
+    "ASPD_p11_c1_s4",
+    "ASPD_p13_c1_s3",
+    "ASPD_p13_c1_s2",
+    "ASPD_p29_c1_s1"
+   ],
+   "C": [
+    "ASPD_p12_c1_s1",
+    "ASPD_p13_c1_s2",
+    "ASPD_p16_c1_s3",
+    "ASPD_p16_c1_s4",
+    "ASPD_p11_c1_s3",
+    "ASPD_p09_c1_s2",
+    "PKH_p20_c1_s2",
+    "ASPD_p13_c1_s1",
+    "PKH_p11_c2_s2",
+    "PKH_p31_c1_s3"
+   ],
+   "BM25_fakta": [
+    "ASPD_p13_c1_s2",
+    "ASPD_p13_c1_s3",
+    "ASPD_p13_c1_s1",
+    "ASPD_p21_c1_s3",
+    "PKH_p31_c1_s2"
+   ],
+   "A_fakta": [
+    "ASPD_p13_c1_s3",
+    "ASPD_p13_c1_s2",
+    "ASPD_p26_c1_s2",
+    "ASPD_p13_c1_s1",
+    "PKH_p18_c2_s2"
+   ]
+  },
+  "pool": [
+   "ASPD_p08_c1_s1",
+   "ASPD_p09_c1_s2",
+   "ASPD_p11_c1_s3",
+   "ASPD_p11_c1_s4",
+   "ASPD_p12_c1_s1",
+   "ASPD_p12_c1_s3",
+   "ASPD_p13_c1_s1",
+   "ASPD_p13_c1_s2",
+   "ASPD_p13_c1_s3",
+   "ASPD_p13_c1_s4",
+   "ASPD_p16_c1_s3",
+   "ASPD_p16_c1_s4",
+   "ASPD_p17_c1_s2",
+   "ASPD_p18_c1_s1",
+   "ASPD_p18_c1_s4",
+   "ASPD_p19_c1_s3",
+   "ASPD_p20_c1_s3",
+   "ASPD_p21_c1_s3",
+   "ASPD_p23_c1_s2",
+   "ASPD_p26_c1_s2",
+   "ASPD_p29_c1_s1"
+  ]
+ }
+}

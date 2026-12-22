@@ -1,0 +1,20 @@
+{"query_id": "PKH_001", "relevan": ["PKH_p05_c1_s2", "PKH_p07_c1_s2"], "asal": {"PKH_p05_c1_s2": "adjudikasi", "PKH_p07_c1_s2": "sepakat"}}
+{"query_id": "PKH_002", "relevan": ["PKH_p07_c1_s3"], "asal": {"PKH_p07_c1_s3": "adjudikasi"}}
+{"query_id": "PKH_003", "relevan": ["PKH_p08_c1_s2", "PKH_p23_c1_s1", "PKH_p23_c1_s2"], "asal": {"PKH_p08_c1_s2": "sepakat", "PKH_p23_c1_s1": "adjudikasi", "PKH_p23_c1_s2": "sepakat"}}
+{"query_id": "PKH_004", "relevan": ["PKH_p13_c1_s1", "PKH_p13_c1_s2"], "asal": {"PKH_p13_c1_s1": "adjudikasi", "PKH_p13_c1_s2": "adjudikasi"}}
+{"query_id": "PKH_005", "relevan": ["PKH_p13_c1_s3", "PKH_p14_c1_s1", "PKH_p14_c1_s3", "PKH_p14_c1_s4", "PKH_p14_c1_s5", "PKH_p15_c1_s1"], "asal": {"PKH_p13_c1_s3": "sepakat", "PKH_p14_c1_s1": "sepakat", "PKH_p14_c1_s3": "sepakat", "PKH_p14_c1_s4": "sepakat", "PKH_p14_c1_s5": "sepakat", "PKH_p15_c1_s1": "sepakat"}}
+{"query_id": "PKH_006", "relevan": ["PKH_p11_c2_s1", "PKH_p11_c2_s2"], "asal": {"PKH_p11_c2_s1": "adjudikasi", "PKH_p11_c2_s2": "adjudikasi"}}
+{"query_id": "PKH_007", "relevan": ["PKH_p11_c2_s2"], "asal": {"PKH_p11_c2_s2": "sepakat"}}
+{"query_id": "PKH_008", "relevan": ["PKH_p12_c1_s3"], "asal": {"PKH_p12_c1_s3": "sepakat"}}
+{"query_id": "PKH_009", "relevan": ["PKH_p11_c2_s2", "PKH_p16_c1_s3"], "asal": {"PKH_p11_c2_s2": "sepakat", "PKH_p16_c1_s3": "sepakat"}}
+{"query_id": "PKH_010", "relevan": ["PKH_p19_c1_s1", "PKH_p19_c1_s2"], "asal": {"PKH_p19_c1_s1": "sepakat", "PKH_p19_c1_s2": "sepakat"}}
+{"query_id": "ASPD_001", "relevan": ["ASPD_p08_c1_s1"], "asal": {"ASPD_p08_c1_s1": "sepakat"}}
+{"query_id": "ASPD_002", "relevan": ["ASPD_p08_c1_s2"], "asal": {"ASPD_p08_c1_s2": "sepakat"}}
+{"query_id": "ASPD_003", "relevan": ["ASPD_p08_c1_s4", "ASPD_p08_c1_s5", "ASPD_p30_c1_s2"], "asal": {"ASPD_p08_c1_s4": "sepakat", "ASPD_p08_c1_s5": "sepakat", "ASPD_p30_c1_s2": "sepakat"}}
+{"query_id": "ASPD_004", "relevan": ["ASPD_p08_c1_s4"], "asal": {"ASPD_p08_c1_s4": "sepakat"}}
+{"query_id": "ASPD_005", "relevan": ["ASPD_p08_c1_s2", "ASPD_p09_c1_s2", "ASPD_p09_c1_s3", "ASPD_p17_c1_s4", "ASPD_p20_c1_s3"], "asal": {"ASPD_p08_c1_s2": "adjudikasi", "ASPD_p09_c1_s2": "sepakat", "ASPD_p09_c1_s3": "sepakat", "ASPD_p17_c1_s4": "adjudikasi", "ASPD_p20_c1_s3": "sepakat"}}
+{"query_id": "ASPD_006", "relevan": ["ASPD_p10_c1_s3"], "asal": {"ASPD_p10_c1_s3": "sepakat"}}
+{"query_id": "ASPD_007", "relevan": ["ASPD_p12_c1_s1"], "asal": {"ASPD_p12_c1_s1": "sepakat"}}
+{"query_id": "ASPD_008", "relevan": ["ASPD_p12_c1_s2"], "asal": {"ASPD_p12_c1_s2": "sepakat"}}
+{"query_id": "ASPD_009", "relevan": ["ASPD_p12_c1_s3", "ASPD_p13_c1_s3", "ASPD_p16_c1_s2", "ASPD_p16_c1_s3"], "asal": {"ASPD_p12_c1_s3": "adjudikasi", "ASPD_p13_c1_s3": "adjudikasi", "ASPD_p16_c1_s2": "adjudikasi", "ASPD_p16_c1_s3": "sepakat"}}
+{"query_id": "ASPD_010", "relevan": ["ASPD_p13_c1_s2"], "asal": {"ASPD_p13_c1_s2": "sepakat"}}

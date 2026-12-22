@@ -1,0 +1,9 @@
+# Infrastruktur dan model saja; inti metode ditulis sendiri di ragexp/
+numpy
+transformers
+torch
+openai
+qdrant-client
+# hanya untuk tes dan pembanding
+scipy
+pytest

@@ -1,0 +1,25 @@
+# lingkungan Python
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+.pytest_cache/
+.deepeval/
+
+# rahasia: API key jangan pernah masuk repo
+.env
+.env.*
+*.key
+secrets*
+
+# indeks Qdrant lokal (bisa dibangun ulang) dan folder ukur ulang
+hasil/qdrant/
+hasil_*/
+
+# berkas sistem dan editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
